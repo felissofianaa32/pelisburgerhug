@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felis Burger Shop</title>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        margin: 0;
+        font-family: Poppins, sans-serif;
+        background: #FFF8F0;
+        color: #5A4635;
+    }
+
+    /* NAVBAR */
+    nav {
+        background: #D8B894;
+        padding: 15px 30px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+        position: sticky;
+        top: 0;
+        z-index: 999;
+    }
+    nav .logo {
+        font-size: 24px;
+        font-weight: 600;
+        color: #4C3A2F;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        margin: 0;
+    }
+    nav ul li a {
+        text-decoration: none;
+        color: #4C3A2F;
+        font-weight: 500;
+        transition: 0.3s;
+    }
+    nav ul li a:hover {
+        color: #7A5F49;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        text-align: center;
+        padding: 90px 20px 60px;
+        background: linear-gradient(135deg, #FFEEDD, #F7E0C1);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Cute floating elements */
+    .cute {
+        position: absolute;
+        font-size: 40px;
+        opacity: 0.35;
+        animation: float 4s ease-in-out infinite;
+    }
+    .c1 { top: 20px; left: 20px; animation-duration: 5s; }
+    .c2 { top: 60px; right: 40px; animation-duration: 6s; }
+    .c3 { bottom: 40px; left: 60px; animation-duration: 4.8s; }
+    .c4 { bottom: 80px; right: 80px; animation-duration: 5.5s; }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-18px); }
+        100% { transform: translateY(0px); }
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+        color: #4C3A2F;
+        font-weight: 600;
+    }
+    .hero p {
+        font-size: 18px;
+        opacity: 0.7;
+        max-width: 520px;
+        margin: auto;
+    }
+
+    /* HERO IMAGE */
+    .hero-img {
+        width: 100%;
+        max-width: 900px;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 25px;
+        margin-top: 45px;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.18);
+    }
+
+    /* PRODUCT SECTION */
+    .product-section {
+        padding: 60px 20px;
+        background: #FFF6EB;
+    }
+    .section-title {
+        font-size: 28px;
+        font-weight: 600;
+        text-align: center;
+        margin-bottom: 40px;
+        color: #4C3A2F;
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .product-card {
+        background: #FFFFFF;
+        border-radius: 20px;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+        padding: 20px;
+        text-align: center;
+        transition: 0.3s;
+    }
+    .product-card:hover {
+        transform: translateY(-10px);
+    }
+
+    .product-img {
+        width: 100%;
+        height: 160px;
+        object-fit: cover;
+        border-radius: 15px;
+        margin-bottom: 20px;
+    }
+
+    .price {
+        font-size: 18px;
+        color: #8A5A2C;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        background: #D8B894;
+        color: #4C3A2F;
+        padding: 10px 18px;
+        border-radius: 10px;
+        border: none;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .btn:hover {
+        background: #E6C9A8;
+    }
+
+    footer {
+        background: #D8B894;
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+    }
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">🍔 Brown Burger Shop</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#promo">Promo</a></li>
+        <li><a href="#contact">Kontak</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <!-- Cute floating elements -->
+    <div class="cute c1">✨</div>
+    <div class="cute c2">🍔</div>
+    <div class="cute c3">⭐</div>
+    <div class="cute c4">💛</div>
+
+    <h1>Welcome to Burger Hug Shop!</h1>
+    <p>Burger spesial dengan cita rasa creamy & lembut, dibuat penuh cinta.</p>
+
+    <img src="Here Comes the BURGER!!!.jpg" class="hero-img">
+</section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="product-section">
+    <h2 class="section-title">🍔 Pilihan Menu Burger</h2>
+
+    <div class="product-grid">
+
+        <div class="product-card">
+            <img src="download (4).jpg" class="product-img">
+            <h3>Classic Pastel Burger</h3>
+            <p>Burger klasik dengan cita rasa lembut dan creamy.</p>
+            <div class="price">Rp 25.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="Juicy Caramelized Onion and Garlic Burgers with Creamy Herb Sauce.jpg" class="product-img">
+            <h3>Cheese Creamy Melt</h3>
+            <p>Lelehan keju creamy berpadu dengan roti lembut.</p>
+            <div class="price">Rp 28.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="burgerrrrrr.jpg" class="product-img">
+            <h3>Spicy Hot Burger</h3>
+            <p>Pedas nikmat yang bikin nagih.</p>
+            <div class="price">Rp 30.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="Juicy Grilled Chicken Burgers for a Perfect Summer Meal - Rustic Recipe Haven.jpg" class="product-img">
+            <h3>Grilled Chicken Burger</h3>
+            <p>Ayam panggang juicy dengan aroma smoky.</p>
+            <div class="price">Rp 32.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="Lachs-Ananas-Burger Rezept _ WW Deutschland.jpg" class="product-img">
+            <h3>Fish Crispy Burger</h3>
+            <p>Ikan renyah dengan tartar creamy.</p>
+            <div class="price">Rp 27.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="Ultimate Juicy Hamburgers.jpg" class="product-img">
+            <h3>Mint Fresh Burger</h3>
+            <p>Rasa mint segar dan unik.</p>
+            <div class="price">Rp 29.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="download (6).jpg" class="product-img">
+            <h3>Honey Sweet Burger</h3>
+            <p>Perpaduan madu manis & daging premium.</p>
+            <div class="price">Rp 34.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+        <div class="product-card">
+            <img src="KFC chicken burger.jpg" class="product-img">
+            <h3>Double Brown Deluxe</h3>
+            <p>Double beef juicy dengan saus spesial.</p>
+            <div class="price">Rp 36.000</div>
+            <button class="btn">Beli Sekarang</button>
+        </div>
+
+    </div>
+</section>
+
+<footer id="contact">
+    © 2025 Brown Burger Shop – Fresh, Creamy & Delicious 🍔
+</footer>
+
+</body>
+</html>
